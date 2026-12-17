@@ -1,5 +1,5 @@
 {
-  "remarks": "Rextron Mimatch - Connect Device",
+  "remarks": "Rextron wire - Subscription HWD",
   "log": {
     "loglevel": "warning"
   },
@@ -24,7 +24,7 @@
   "outbounds": [
     {
       "tag": "proxy",
-      "remarks": "Rextron Mimatch - Connect Device",
+      "remarks": "Rextron wire - Subscription HWD",
       "protocol": "hysteria",
       "settings": {
         "address": "45.128.60.220",
@@ -33,7 +33,7 @@
       },
       "streamSettings": {
         "hysteriaSettings": {
-          "auth": "Anc90Z7UHVqtMFK3AHx75-EMXmtNaDv_:IrquOZVpuacY_-K7CIwynDzzxj517dQVoMVWkjB_JZk",
+          "auth": "fUM8t2jOUJbtHfXxctKRx8NIiW2eg3WQ:cs6LJ7Evz5A74PVqNUpgkQ9TvUf4r1qlf5cE5sCVkBE",
           "version": 2
         },
         "network": "hysteria",
